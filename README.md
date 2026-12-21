@@ -2,7 +2,7 @@
 
 **Applied Mathematician · Computer Engineering student (9th semester)**
 
-In my free time, I build mathematical models and machine learning algorithms from scratch using Python and Rust.
+Building stuff from the ground up just because why not?
 
 ---
 
@@ -34,4 +34,4 @@ A machine learning library built from scratch: a linear classifier (binary and o
 
 ---
 
-*São Paulo, Brazil · Open to remote opportunities*
+*São Paulo, Brazil*
